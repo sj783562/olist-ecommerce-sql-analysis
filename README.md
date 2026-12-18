@@ -110,6 +110,12 @@ Olist-Ecommerce-SQL-Analysis/
 └── README.md
 ```
 
+## Database Schema
+
+The following Entity Relationship Diagram (ERD) illustrates the PostgreSQL database structure, including its nine tables and primary/foreign key relationships.
+
+![Olist Database ERD](Images/database_erd.png)
+
 ## Analysis Sections
 
 ### Business Analysis
