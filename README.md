@@ -116,6 +116,32 @@ The following Entity Relationship Diagram (ERD) illustrates the PostgreSQL datab
 
 ![Olist Database ERD](Images/database_erd.png)
 
+## Project Screenshots
+
+### Database Entity Relationship Diagram
+
+![Database ERD](Images/database_erd.png)
+
+### Data Validation
+
+![Data Validation](Images/data_validation.png)
+
+### Monthly Sales Analysis
+
+![Monthly Revenue Trend](Images/sales_analysis.png)
+
+### Customer Segmentation
+
+![RFM Customer Analysis](Images/customer_analysis.png)
+
+### Delivery Performance
+
+![Delivery Analysis](Images/delivery_analysis.png)
+
+### Final Business KPIs
+
+![Final KPIs](Images/final_kpis.png)
+
 ## Analysis Sections
 
 ### Business Analysis
