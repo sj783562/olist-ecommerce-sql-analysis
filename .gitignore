@@ -1,0 +1,21 @@
+# Exclude original dataset files
+Data/*.csv
+
+# PostgreSQL backup files
+*.sql.backup
+*.dump
+
+# Temporary files
+*.log
+*.tmp
+
+# VS Code workspace settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Python cache (if applicable)
+__pycache__/
+*.pyc
